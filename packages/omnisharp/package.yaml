@@ -2,7 +2,7 @@
 name: omnisharp
 description: |
   OmniSharp language server based on Roslyn workspaces. This version of Omnisharp requires dotnet (.NET 6.0) to be
-  installed.
+  installed. (fix download url)
 homepage: https://github.com/OmniSharp/omnisharp-roslyn
 licenses:
   - MIT
